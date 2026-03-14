@@ -1,0 +1,79 @@
+{
+  "1331317636239458474": {
+    "ticketCategoryId": "1331317637572988963",
+    "ticketLogsChannelId": "1331317638827344023",
+    "modLogsChannelId": "1331317638827344018",
+    "welcomeChannelId": "1331317636793110564",
+    "goodbyeChannelId": "1481785284944330773",
+    "announceDefaultChannelId": "",
+    "ticketPanelChannelId": "1331317637572988965",
+    "ticketPanelTitle": "Support",
+    "ticketPanelDescription": "📩 **Centre de support**\r\n\r\nBienvenue dans le système de tickets de **{server}**.\r\n\r\nSélectionnez la catégorie correspondant à votre demande dans le menu ci-dessous afin d’ouvrir un ticket privé avec notre équipe.\r\n\r\n🔹 Support général  \r\n🔹 Demande de débannissement  \r\n🔹 Recrutement staff  \r\n🔹 Question boutique  \r\n🔹 Autres demandes\r\n\r\n⚠️ Merci de bien expliquer votre problème et d’éviter d’ouvrir plusieurs tickets pour la même demande.\r\n\r\nNotre équipe vous répondra dès que possible.",
+    "welcomeMessage": "👋 **Bienvenue sur {server} !**\r\n\r\nHey {user} 🎉  \r\nNous sommes ravis de t'accueillir parmi nous !\r\n\r\n📜 Pense à lire le règlement du serveur pour éviter tout problème.  \r\n🎫 Si tu as besoin d'aide, tu peux ouvrir un **ticket** et le staff te répondra rapidement.\r\n\r\n✨ Nous espérons que tu passeras un excellent moment avec la communauté !\r\n\r\nAmuse-toi bien et profite du serveur 😄",
+    "goodbyeMessage": "😢 **Un membre vient de nous quitter...**\r\n\r\n**{username}** a quitté **{server}**.\r\n\r\nMerci d'avoir fait partie de notre communauté 💜  \r\nNous espérons te revoir un jour !\r\n\r\nBonne continuation pour la suite 👋",
+    "ticketReasons": [
+      {
+        "label": "Recrutement Staff",
+        "value": "recrutement_staff",
+        "description": "Candidature staff"
+      },
+      {
+        "label": "Demande Support",
+        "value": "demande_support",
+        "description": "Aide générale"
+      },
+      {
+        "label": "Légal/Illégal",
+        "value": "legal_illegal",
+        "description": "Question ou signalement"
+      },
+      {
+        "label": "Demande Deban",
+        "value": "demande_deban",
+        "description": "Demande de débannissement"
+      },
+      {
+        "label": "Question Boutique",
+        "value": "question_boutique",
+        "description": "Paiement, achat, boutique"
+      }
+    ],
+    "autoRolesOnJoin": [],
+    "levels": {
+      "enabled": true,
+      "minXp": 15,
+      "maxXp": 25,
+      "cooldownSeconds": 60,
+      "announceChannelId": "1482066179114664127",
+      "voiceEnabled": true,
+      "voiceXpPer2Min": 15,
+      "maxLevel": 100,
+      "rewards": []
+    },
+    "automod": {
+      "enabled": true,
+      "antiInvite": true,
+      "antiLinks": true,
+      "antiCaps": true,
+      "antiSpam": true,
+      "antiMentions": true,
+      "mentionLimit": 5,
+      "capsPercent": 70,
+      "spamMessages": 5,
+      "spamSeconds": 8,
+      "sanctionType": "delete",
+      "timeoutMinutes": 10
+    },
+    "reactionRoles": [
+      {
+        "channelId": "1331317636793110565",
+        "title": "🌆 ASTIVA RP — Règlement Officiel du Serveur | Respect, Fair-Play et Bonne Ambiance Obligatoires pour Garantir une Expérience Roleplay Agréable à Tous les Membres de la Communauté",
+        "description": "📜 Règlement Général\r\n1️⃣ Respect entre les membres\r\n\r\nLe respect est obligatoire pour tous les membres du serveur.\r\n\r\nIl est strictement interdit :\r\n\r\nd'insulter ou provoquer un autre membre\r\n\r\nde harceler ou rabaisser quelqu'un\r\n\r\nd'avoir des propos racistes, sexistes, homophobes ou discriminatoires\r\n\r\nde menacer un membre ou un membre du staff\r\n\r\nTout comportement toxique pourra être sanctionné immédiatement.\r\n\r\n2️⃣ Comportement dans les salons\r\n\r\nChaque salon possède une utilité précise.\r\n\r\nMerci de :\r\n\r\nutiliser les salons correctement\r\n\r\néviter le hors-sujet\r\n\r\nrester respectueux dans les discussions\r\n\r\ngarder une bonne ambiance\r\n\r\nLes messages inutiles, provocateurs ou visant à créer des conflits ne seront pas tolérés.\r\n\r\n3️⃣ Spam et Flood\r\n\r\nLe spam est strictement interdit.\r\n\r\nCela inclut :\r\n\r\nl'envoi répété de messages\r\n\r\nles majuscules abusives\r\n\r\nles emojis excessifs\r\n\r\nles copier-coller répétitifs\r\n\r\nLe but est de garder le chat lisible et agréable pour tous.\r\n\r\n4️⃣ Publicité\r\n\r\nLa publicité est interdite sans l'autorisation du staff.\r\n\r\nCela concerne :\r\n\r\nles serveurs Discord\r\n\r\nles chaînes YouTube\r\n\r\nles comptes Twitch\r\n\r\nles projets personnels\r\n\r\nles liens promotionnels\r\n\r\nToute publicité non autorisée pourra entraîner une sanction.\r\n\r\n5️⃣ Contenus interdits\r\n\r\nLes contenus suivants sont interdits sur le serveur :\r\n\r\ncontenu NSFW ou pornographique\r\n\r\ncontenu violent ou choquant\r\n\r\ncontenu illégal\r\n\r\ncontenu discriminatoire\r\n\r\ncontenu visant à nuire à un membre ou au serveur\r\n\r\nNous voulons garder un environnement sain et sécurisé pour tout le monde.\r\n\r\n6️⃣ Mentions abusives\r\n\r\nLes mentions abusives sont interdites.\r\n\r\nIl est interdit de spam :\r\n\r\n@everyone\r\n\r\n@here\r\n\r\nplusieurs membres à la fois\r\n\r\nLes mentions doivent être utilisées uniquement lorsque c'est nécessaire.\r\n\r\n7️⃣ Pseudonymes et profils\r\n\r\nVotre pseudo, avatar et profil doivent rester corrects et respectueux.\r\n\r\nIl est interdit d'utiliser :\r\n\r\nun pseudo offensant\r\n\r\nun pseudo provocateur\r\n\r\nun avatar choquant ou inapproprié\r\n\r\nLe staff peut demander un changement de pseudo si nécessaire.\r\n\r\n8️⃣ Respect du staff\r\n\r\nLe staff est présent pour assurer le bon fonctionnement du serveur.\r\n\r\nMerci de :\r\n\r\nrespecter leurs décisions\r\n\r\nrester calme en cas de problème\r\n\r\ndiscuter poliment en cas de désaccord\r\n\r\nToute contestation doit se faire dans le respect et en privé.\r\n\r\n9️⃣ Sanctions\r\n\r\nLes sanctions peuvent varier selon la gravité de la situation :\r\n\r\navertissement\r\n\r\nsuppression de messages\r\n\r\nmute temporaire\r\n\r\nkick\r\n\r\nbannissement temporaire\r\n\r\nbannissement définitif\r\n\r\nLe staff se réserve le droit d'appliquer la sanction jugée nécessaire.\r\n\r\n🔟 Règlement évolutif\r\n\r\nLe règlement peut être modifié ou complété à tout moment.\r\n\r\nIl est de la responsabilité de chaque membre de se tenir informé des règles.\r\n\r\n⚠️ Acceptation du règlement\r\n\r\nEn rejoignant le serveur ASTIVA RP, vous acceptez automatiquement l'ensemble du règlement.\r\n\r\nNous vous souhaitons un excellent moment sur ASTIVA RP et un bon roleplay à tous.\r\n\r\n🌆 Bon jeu sur ASTIVA RP !",
+        "emoji": "👍",
+        "roleId": "1482139822943506602",
+        "sentMessageId": "1482151544290934898"
+      }
+    ],
+    "staffRoleId": ""
+  }
+}
